@@ -40,7 +40,7 @@ public class EmpresaService implements UserDetailsService {
 
         Empresa novaEmpresa = new Empresa();
 
-        novaEmpresa.setNome(dto.nomeEmpresa());
+        novaEmpresa.setNomeEmpresa(dto.nomeEmpresa());
         novaEmpresa.setCnpj(dto.cnpj());
         novaEmpresa.setEmail(dto.email());
         novaEmpresa.setSenha(passwordEncoder.encode(dto.senha()));

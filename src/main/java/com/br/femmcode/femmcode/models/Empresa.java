@@ -10,9 +10,18 @@ import org.springframework.data.mongodb.core.mapping.Document;
 @Data
 public class Empresa extends Usuario{
 
+    private String nomeEmpresa;
     private String cnpj;
     private StatusEmpresa status = StatusEmpresa.PENDENTE;
 
+
+      public String getNomeEmpresa() {
+        return nomeEmpresa;
+    }
+
+    public void setNomeEmpresa(String nomeEmpresa) {
+        this.nomeEmpresa = nomeEmpresa;
+    }
     public String getCnpj() {
         return cnpj;
     }
